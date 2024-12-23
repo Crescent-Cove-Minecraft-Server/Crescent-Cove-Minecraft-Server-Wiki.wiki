@@ -1,0 +1,3 @@
+The rules of war will be here whenever we finish creating the rulebook for it. Since this is a roleplay server, we handle nation/town combat differently than a factions or PVP server may. It is not the primary feature of our gameplay, but is certainly important to the world! 
+
+One rule to keep in mind, is that the Nether and End dimensions are completely free game when it comes to PVP, looting, and griefing, as they are considered to be Bad Lands, so be careful out there!
