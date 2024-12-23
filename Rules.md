@@ -1,0 +1,1 @@
+All of the rules will go here. The original document itself can be viewed [here](https://docs.google.com/document/d/1jAtLuF88E10X8gw_K_hMf4A14q7uwm_0tNQ9JUcGuNk/edit?usp=sharing).
