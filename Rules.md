@@ -230,3 +230,166 @@ A condensed list of all of our rules, please make sure to read through these as 
 
         4.7.4. You may not force an unwilling player through a nether portal by any means.
 
+***
+
+## 5. Roleplay Rules
+
+[Moderate] You are not allowed to take inspiration from regimes, ideologies, and governments which have committed real-life atrocities or are founded on doing so. This includes, but is not limited to, the Nazis, the American Confederacy, Fascist Italy, Terrorist Groups, Imperial Japan, the Khmer Rouge, the Soviet Union, or other explicitly Fascist regimes.
+[Moderate] You are not allowed to roleplay systematic slavery.
+[Moderate] You are not allowed to roleplay slavery of individuals, unless there is informed out-of-character consent from the enslaved party / parties.
+[Moderate] You are not allowed to roleplay as real life regimes, governments, countries, peoples, or religions. This is to benefit the lore and immersion of the server.
+
+***
+
+## 6. Plugin Rules
+[Moderate] In-real-life names or blatantly meme names may not be used as towny or nation names. Admins reserve the right to rename lands deemed as breaking these rules.
+[Moderate] Building or claiming land within 12 chunks of another town, especially if it impedes on their potential growth, is disallowed.
+If a town runs out of money, it will become ruined, and will no longer be protected by the claim after a period of time.
+If an owner of a town is banned, members of the town can request to have the ownership passed onto the next highest member by a staff member.
+[Moderate] Using any plugin on the server to scam other players is not allowed. This includes, but is not limited to:
+[Moderate] Using the QuickShop plugin to create shop chests that sell another item than what you say they sell.
+[Moderate] Using the trading plugin to trade items that have been renamed to look like another, more valuable, item.
+[Moderate] Using /rename, /lore and /setloreline to create items that look like they have enchantments that they don’t actually have. Creating “fake enchantments” is still allowed, as long as the enchantment has a different base color than gray, or it doesn’t have the same name as any of the enchantments in vanilla Minecraft and you don’t claim that it is a real enchantment.
+[Moderate] Falsely claiming to own land and “selling it” to other players. This can include, but is not limited to, using an account with a similar name as the owner of the land, doctoring screenshots to make it look like you own the land, etc.
+We suggest requesting an admin to be a middleman to prevent this.
+[Severe] Scamming new or returning players.
+Naming of an item / land.
+Renaming an item (via plugin or anvil) so that it breaks any of the rules will result in a punishment equivalent to having spoken / typed it.
+Creating / renaming a town so that it includes words that break the server rules will result in the corresponding punishment as stated above.
+
+***
+
+## 7. Griefing & Structure Rules
+Griefing is defined as the destruction or construction of disruptive structures on a large scale. Cases of griefing are dealt with depending on the size and effect of such disruptive structures. Killing any animals in a claimed area will count as griefing.
+
+NOTE: Griefing rules do not apply to the Nether, which is considered Bad Lands.
+
+[Minor] No building at spawn without permission.
+[Severe] Do not grief or steal from the houses of the OG players at spawn. This is strictly prohibited, regardless of whether the land is claimed or not.
+[Minor] TNT Cannons are not allowed.
+[Minor] Redstone flying machines are allowed only in the End and must be personal sized, and must be deactivated / destroyed after use.
+[Moderate] Unending redstone cycles are disallowed.
+[Minor] Large-scale griefing is not allowed. However, claiming your land is encouraged and small instances of griefing need to be handled between players.
+[Moderate] Large-scale griefing within a claim, or the wilderness within 3 chunks of a claim, is disallowed, unless it is done by the owner of the claim.
+This counts for the removal of buildings, unless there is explicit permission from the claim owner to proceed with such removal, or otherwise the player removing is also the player who built the structure.
+[Moderate] Extreme resource collection can be counted as griefing, based on staff discretion.
+[Severe] Should staff deem the amount griefed to be extraordinarily large, it will be considered major griefing and be punished more severely than regular griefing.
+[Severe] Using lava and water to create large cobblestone structures, also known as lavacasting, is not allowed. This is generally considered more grave than other forms of griefing, and is disallowed in all circumstances both within claims and in the wilderness.
+Inappropriate builds will be removed and may result in punishment.
+[Severe] Symbols built with malicious content are disallowed.
+[Extreme] Players are not allowed to build swastikas under any circumstances.
+[Extreme] Lag machines are strictly prohibited.
+
+***
+
+## 8. Theft Rules
+
+NOTE: Theft rules do not apply to the Nether, which is considered Bad Lands.
+
+Petty theft and scamming is allowed, and must be handled by the community, as long as it doesn’t break any of the plugin rules stated earlier in this document.
+Theft that is older than 1 - 3 months will not be moderated, depending on severity.
+[Minor] Theft (stealing substantial amounts of money or items from claimed land, unclaimed areas are fair game) is not allowed. 
+[Moderate] You are not allowed to kick players from your town for the sole purpose of removing their shop chests or stealing their items.
+[Moderate] You are not allowed to unclaim and reclaim a whole town in order to steal it from its previous owner.
+This only applies to players trusted in claims - if the permissions allow for non-trusted players to take items, it is not considered theft.
+[Severe] Do not grief or steal from the houses of the OG players at spawn. This is strictly prohibited.
+[Severe] Should staff deem the amount stolen to be extraordinarily large, it will be considered grand theft and be punished more severely than regular theft.
+
+***
+
+## 9. Inappropriate Skins and Profiles
+[Severe] Players using a skin or name considered inappropriate will be banned until they change it and appeal their ban. These extend to both in-game moderation and Discord.
+[Severe] Profile pictures portraying suggestive or explicit sexual content is not allowed.
+[Severe] Skins/Profile pictures portraying the presence of sexual bodily fluids will be considered inappropriate, and therefore are not allowed.
+[Severe] Usernames and discord bios with clear & graphic sexual intent are banned.
+[Extreme] Skins/Profile pictures that portray genocidal or dictatorial regimes, bigoted ideologies, or certain groups of recent history will be considered inappropriate. 
+This includes, but is not limited to, the Nazis, the American Confederacy, the KKK, Fascist Italy, Terrorist Groups, Imperial Japan, the Khmer Rouge, or the Soviet Union.
+[Extreme] Usernames and discord bios that refer to or glorify genocidal or dictatorial regimes, bigoted ideologies. 
+This includes, but is not limited to, the Nazis, the American Confederacy, the KKK, Fascist Italy, Terrorist Groups, Imperial Japan, the Khmer Rouge, or the Soviet Union.
+[Extreme] Usernames and discord bios containing words that are banned on the server (i.e. slurs) are banned.
+
+***
+
+## 10. Toxicity Rules
+Toxicity is considered to be a set of behaviors done with the intent or effect, willing or not, of insulting, belittling, threatening, or otherwise creating a negative impact and experience for other people.
+
+The use of personal beliefs in order to justify bigotry, or the breaking of any of the rules in this document, is not accepted as a valid appeal.
+Players are asked to cut contact with other players that are constantly insulting and entering in conflict with them. This can be done through discord blocks and the use of /ignore.
+[Moderate] Excessively hostile language is not allowed (this includes the use of things like KYS, saying others were/should’ve been bullied, bringing up trauma in a demeaning way).
+[Moderate] Repeated insulting, gloating, or mockery is not allowed. Repeated insults (regarding for example- people’s intelligence, toughness, or whether or not people like them), especially in a noticeably vitriolic, angry, and profane way is not allowed.
+[Moderate] The comparison of another individual or group of people to totalitarian, genocidal, or dictatorial regimes is strictly disallowed.
+[Severe] Should a player be found continuing to target and harass another, they will be punished accordingly.
+[Severe] Repeatedly targeting a player or group of players through the means of wars, raiding, minor griefing in a 7 day period is harassment. 
+This does not apply in the Nether.
+
+***
+
+## 11. Bigotry Rules 
+[Severe] The use of derogatory slurs is disallowed as per staff discretion.
+[Extreme] Hard slurs (words whose main or only usage is derogatory against a group of people) are bannable. 
+[Severe] Soft slurs (words that are not necessarily derogatory, but can still be charged with offensive intent) will be punished depending on context. 
+Soft slurs with clear derogatory intent will be punished as if they were hard slurs. 
+[Extreme] No blatant / insensitive discrimination or comments based on race, gender, sexuality or religion. Moderation will be issued based on examination of its severity.
+
+***
+
+## 12. Edginess & Political Discussion Rules
+“Edgy” is understood as anything that glorifies or makes humour out of the holocaust, slavery, manmade famines, September 11th, political torture, pedophilia, the AIDS epidemic, domestic abuse, antisemitic conspiracy theories, descriptive gore, mental health issues, and other sensitive topics. It also extends to anything that mocks ethnicities, minorities, gender identity, etc.
+
+Staff reserves the right to shut down any discussions involving edgy topics.
+Players are allowed to engage in honest and good faith discussion of these events, so long as it does not devolve into apologetical dismissal or glorification of their perpetrators, or otherwise validation.
+This extends, but is not limited to, the Holocaust, the Holodomor, crimes against Native Americans, colonial atrocities, Armenian genocide, Rwandan genocide, atrocities perpetrated by Imperial Japan, Soviet purges & manmade famines, Bengali famine, enslavement & genocide of Black Americans, the Khmer Rouge, etc.
+[Minor] Political discussion relating to in-real-life issues is discouraged. Staff reserves the right to shut down political discussions, especially in cases where it could be considered that the discussion will devolve into toxicity or edginess. The same extends to discussions on in-real-life religions.
+[Moderate] Needlessly edgy statements, jokes, memes and language are not allowed.
+
+***
+
+## 13. Targeted Bans & Ban Weaponization
+[Moderate] Ban Folders - Keeping folders to store and categorize massive amounts of evidence in order to pull out when it is advantageous is not allowed. This is scummy metagaming. 
+This is only bannable with evidence of a dedicated ban folder, not player testament alone. 
+This does not apply if someone is building a case for recent toxicity against a specific player.
+[Severe]  Ban Wars - It is not allowed to report someone as an in-game tool, aka starting a “ban war”. Any evidence that directly shows players intending to use bans as a weapon in a conflict, starting a ban war, use blackmail of evidence in order to influence in game events, etc., will result in this player being banned.
+This may lead to a reduction in the original reported ban based on staff discretion. 
+This does not apply based on the timing or speculated motivation of a report alone, and must be based on clear and direct evidence.
+
+***
+
+## 14. Sexual Interaction Rules
+Interactions or comments of sexual and erotic nature are not allowed. 
+This extends to all Crescent Cove platforms. 
+It’s important to note that sexual interaction rules regarding minors (pedophilia) do not abide by the statute of limitations! This is all for the safety of our community.
+Staff reserves the right to confiscate in-game books containing sexual material.
+If you are a minor (under 18 or the age of consent in your country) and another player asks to meet you in person, please contact staff immediately.
+[Moderate] Reaching out or seeking sexual interaction as a minor is punishable. Lying about your age in these circumstances is also punishable.
+[Moderate] Inappropriate comments towards someone, especially if they show discomfort, will be punished.
+[Extreme] Breaking the above will be punished harsher should the victim be a minor.
+[Severe] DMing another player unsolicited messages of sexual or suggestive content will be punished.
+[Severe] Sexual, erotic, and graphic comments on public chats where minors are present will be punished.
+[Severe] Sexual activity between inappropriately aged players will result in a ban.
+[Severe] Inciting or fabricating sexual harassment allegations will be punished.
+[Severe] Any evidence of low level sexual harassment or solicitation will be taken much more seriously (with a lower threshold of evidence and no plausible deniability) if the violating player has a history of these activities in our community. 
+[Severe] Erotic roleplay is not allowed anywhere within the Crescent Cove community.
+[Severe] Writing and/or distributing sexual content is punishable.
+[Extreme]  Pedophilia, grooming or sexual harassment of any kind will fall under illicit behaviour will result in a ban.
+
+***
+
+## 15. Miscellaneous Rules
+Sharing Personal Information
+[Severe] Any reported jokes in any Crescent Cove related servers that involve the distribution of random, valid IP addresses (IPv4 format xxx.xxx.xxx.xxx), phone numbers, or addresses will be punished.
+[Extreme] The distribution of IP Grabbers or Viruses, as well as the act of doxxing, are strictly forbidden. 
+This includes, but is not limited to, sharing someone else’s sensitive/private information such as names, addresses, phone numbers, region of residence, etc.
+Illegal Behavior
+[Extreme] All laws regarding Minecraft as a medium apply on the server. Using the server, Discord or any property related to Crescent Cove to exchange real life goods or illegal content is not allowed.
+[Extreme] Encouraging illegal behavior or the exchange of real life goods.
+[Extreme] Committing clearly illegal acts within the community or server, especially those with social ramifications, is punishable.
+Investigations, Evidence, Blackmail, and Weaponization
+[Severe] Withholding evidence of a player's rule break that is currently punishable in order to get in-game or social advantages or favors from that player is not allowed. 
+Any evidence of this must require the blackmailer using the evidence as a way to get what they want, or threatening to leak or report for it. 
+This does not apply to blackmailing using in-game political or social information, this form of in-game blackmail is allowed.
+[Extreme] Lying during staff investigations of rule breaking, even surrounding the context of the rules, may result in a ban, especially when the investigation surrounds a serious issue.
+[Extreme] Modifying evidence (screenshots, logs, etc.) to get a benefit from staff or evade punishment is not allowed.
+[Extreme] Lying about information or evidence in order to get somebody banned is strictly not allowed.
+
+***
+
