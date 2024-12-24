@@ -1,4 +1,4 @@
-A list of our ranks will be here with all the features each rank has access to!
+Crescent Cove has an in-game rank system that requires in-game money and experience levels to rank up! These ranks give you access to commands and permissions that vary from basic necessities, common conveniences, fun additions, to powerful skills. Currently, there are no paid ranks on Crescent Cove, but we're not opposed to adding some in the future for cosmetic and lore features!
 
 ## Explorer (Default)
 
@@ -27,6 +27,7 @@ Explorer is the rank all players are assigned to when you join the world. It giv
 * `/werewolf`
 
 ## Adventurer
+
 The Adventurer rank gives you access to all of the basic commands you'd need to enjoy the server! This includes the ability to be able to send teleport request, AngelChest commands, and more.
 
 **Cost:** 1000  
@@ -47,17 +48,50 @@ The Adventurer rank gives you access to all of the basic commands you'd need to 
 * `/season`
 
 ## Merchant
+
 The Merchant rank gains access to commands that make it easier to buy, sell, and otherwise trade items.
+
 **Cost:**  
 **Experience:**  
 **Commands/Permissions:** 
 * +1 Homes
 * Nickname can be gold.
-* Can create QuickShops.
-* BlepFishing Commands (`leaderboard`, `listfish`, `quests`, `sell`, `sellall`)
+* Can create QuickShops (`/quickshop create`, etc.)
+* BlepFishing Commands (`/bf leaderboard`, `/bf listfish`, `/bf quests`, `/bf sell`, etc.)
 * `/baltop`
 * `/condense`
 * `/pay`
-* `/sell`
 * `/pigeon`
+* `/sell`
 * `/showitem radius`
+
+## Artisan
+
+The Artisan rank provides commands that make it easier to craft and create items, as well as making it easier to further grow your trade work.
+
+**Cost:**  
+**Experience:**  
+**Commands/Permissions:**  
+* +1 Homes
+* Nicknames can be yellow.
+* Can create PlayerWarps (`/pwarp create`, `/pwarp setlore`, `/pwarp setprice`, etc.)
+* `/recipe`
+* `/showitem player`
+* `/workbench`
+
+## Noble
+
+The Noble rank represents becoming more affluent and building networks with other nobles. This means you can discover who anyone is and put out manhunts for unsavory individuals.
+
+**Cost:**  
+**Experience:**  
+**Commands/Permissions:**  
+* +1 Homes
+* Nicknames can be aqua and bolded.
+* You can now break and pickup spawners with silk touch pickaxes (SilkSpawners).
+* `/whois`, `/realname`
+* `/wanted`
+
+## Squire
+
+The Squire rank
