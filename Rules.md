@@ -199,7 +199,7 @@ A condensed list of all of our rules, please make sure to read through these as 
 
 ## 4. PVP Rules
 
-> **NOTE:** Normal PVP rules do not apply to the Nether, which is considered Bad Lands. However, the rules described in 4.1 (harassment/toxicity), 4.7 (feet grinders), and 4.8 (trapping players) still apply.
+> **NOTE:** Normal PVP rules do not apply to the Nether, which is considered Bad Lands. However, the rules described in 4.1 (harassment/toxicity), 4.6 (feet grinders), and 4.7 (trapping players) still apply.
 
 4.1. You are allowed to kill people, as long as such killing does not break harassment/toxicity rules.
 
