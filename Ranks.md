@@ -24,11 +24,12 @@ Explorer is the rank all players are assigned to when you join the world. It giv
 * `/tpr`
 * `/warp`
 * `/marry`
+* `/vampire`
 * `/werewolf`
 
 ## Adventurer
 
-The Adventurer rank gives you access to all of the basic commands you'd need to enjoy the server! This includes the ability to be able to send teleport request, AngelChest commands, and more.
+The Adventurer rank gives you access to all of the basic commands you'd need to enjoy the server! This includes the ability to be able to send teleport requests, AngelChest commands, and more.
 
 **Cost:** 1,000  
 **Experience:** 2 XP Levels  
