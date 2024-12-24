@@ -270,7 +270,7 @@ A condensed list of all of our rules, please make sure to read through these as 
         using an account with a similar name as the owner of the land, doctoring screenshots to make it look like you own the  
         land, etc.
 
-> > We suggest requesting an admin to be a middleman to prevent this.
+> > > We suggest requesting an admin to be a middleman to prevent this.
 
         6.5.5. **[Severe]** Scamming new or returning players.
 
@@ -280,7 +280,7 @@ A condensed list of all of our rules, please make sure to read through these as 
         having spoken/typed it.
 
         6.6.2. Creating/renaming a town so that it includes words that break the server rules will result in the corresponding  
-       punishment as stated above.
+        punishment as stated above.
 
 ***
 
@@ -288,37 +288,37 @@ A condensed list of all of our rules, please make sure to read through these as 
 
 Griefing is defined as the destruction or construction of disruptive structures on a large scale. Cases of griefing are dealt with depending on the size and effect of such disruptive structures. Killing any animals in a claimed area will count as griefing.
 
-NOTE: Griefing rules do not apply to the Nether, which is considered Bad Lands.
+> **NOTE:** Griefing rules do not apply to the Nether, which is considered Bad Lands.
 
-[Minor] No building at spawn without permission.
+7.1. **[Minor]** No building at spawn without permission.
 
-[Severe] Do not grief or steal from the houses of the OG players at spawn. This is strictly prohibited, regardless of whether the land is claimed or not.
+        7.1.1. **[Severe]** Do not grief or steal from the houses of the OG players at spawn. This is strictly prohibited, regardless of whether the land is claimed or not.
 
-[Minor] TNT Cannons are not allowed.
+7.2. **[Minor]** TNT Cannons are not allowed.
 
-[Minor] Redstone flying machines are allowed only in the End and must be personal sized, and must be deactivated/destroyed after use.
+7.3. **[Minor]** Redstone flying machines are allowed only in the End and must be personal sized, and must be deactivated/destroyed after use.
 
-[Moderate] Unending redstone cycles are disallowed.
+7.4. **[Moderate]** Unending redstone cycles are disallowed.
 
-[Minor] Large-scale griefing is not allowed. However, claiming your land is encouraged and small instances of griefing need to be handled between players.
+7.5. **[Minor]** Large-scale griefing is not allowed. However, claiming your land is encouraged and small instances of griefing need to be handled between players.
 
-[Moderate] Large-scale griefing within a claim, or the wilderness within 3 chunks of a claim, is disallowed, unless it is done by the owner of the claim.
+        7.5.1. **[Moderate]** Large-scale griefing within a claim, or the wilderness within 3 chunks of a claim, is disallowed, unless it is done by the owner of the claim.
 
-This counts for the removal of buildings, unless there is explicit permission from the claim owner to proceed with such removal, or otherwise the player removing is also the player who built the structure.
+> > > > This counts for the removal of buildings, unless there is explicit permission from the claim owner to proceed with such removal, or otherwise the player removing is also the player who built the structure.
 
-[Moderate] Extreme resource collection can be counted as griefing, based on staff discretion.
+        7.5.2. **[Moderate]** Extreme resource collection can be counted as griefing, based on staff discretion.
 
-[Severe] Should staff deem the amount griefed to be extraordinarily large, it will be considered major griefing and be punished more severely than regular griefing.
+        7.5.3. **[Severe]** Should staff deem the amount griefed to be extraordinarily large, it will be considered major griefing and be punished more severely than regular griefing.
 
-[Severe] Using lava and water to create large cobblestone structures, also known as lavacasting, is not allowed. This is generally considered more grave than other forms of griefing, and is disallowed in all circumstances both within claims and in the wilderness.
+        7.5.4. **[Severe]** Using lava and water to create large cobblestone structures, also known as lavacasting, is not allowed. This is generally considered more grave than other forms of griefing, and is disallowed in all circumstances both within claims and in the wilderness.
 
-Inappropriate builds will be removed and may result in punishment.
+7.6. Inappropriate builds will be removed and may result in punishment.
 
-[Severe] Symbols built with malicious content are disallowed.
+        7.6.1. **[Severe]** Symbols built with malicious content are disallowed.
 
-[Extreme] Players are not allowed to build swastikas under any circumstances.
+        7.6.2. **[Extreme]** Players are not allowed to build swastikas under any circumstances.
 
-[Extreme] Lag machines are strictly prohibited.
+7.7. **[Extreme]** Lag machines are strictly prohibited.
 
 ***
 
