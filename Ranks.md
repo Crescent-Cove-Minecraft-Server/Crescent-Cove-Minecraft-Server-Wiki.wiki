@@ -179,7 +179,7 @@ The Master rank gains you the ability to return to where you've died and create 
 
 ## Valkyrie
 
-The Valkyrie rank
+The Valkyrie rank gives you the ability to return to all realms where you've died or teleported from, the magical skills needed to repair minor flaws in tools, and wings that give you the ability to fly in the overworld.
 
 **Cost:** 5,000,000  
 **Experience:** 10 XP Levels    
