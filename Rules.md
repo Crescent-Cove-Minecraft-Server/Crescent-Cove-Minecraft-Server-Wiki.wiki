@@ -329,23 +329,23 @@ Griefing is defined as the destruction or construction of disruptive structures 
 
 ## 8. Theft Rules
 
-NOTE: Theft rules do not apply to the Nether, which is considered Bad Lands.
+> NOTE: Theft rules do not apply to the Nether, which is considered Bad Lands.
 
-Petty theft and scamming is allowed, and must be handled by the community, as long as it doesn’t break any of the plugin rules stated earlier in this document.
+8.1. Petty theft and scamming is allowed, and must be handled by the community, as long as it doesn’t break any of the plugin rules stated earlier in this document.
 
-Theft that is older than 1 - 3 months will not be moderated, depending on severity.
+8.2. Theft that is older than 1 - 3 months will not be moderated, depending on severity.
 
-[Minor] Theft (stealing substantial amounts of money or items from claimed land, unclaimed areas are fair game) is not allowed. 
+8.3. **[Minor]** Stealing substantial amounts of money or items from claimed land (unclaimed areas are generally fair game) is not allowed. 
 
-[Moderate] You are not allowed to kick players from your town for the sole purpose of removing their shop chests or stealing their items.
+8.4. **[Moderate]** You are not allowed to kick players from your town for the sole purpose of removing their shop chests or stealing their items.
 
-[Moderate] You are not allowed to unclaim and reclaim a whole town in order to steal it from its previous owner.
+8.5. **[Moderate]** You are not allowed to unclaim and reclaim a whole town in order to steal it from its previous owner.
 
-This only applies to players trusted in claims - if the permissions allow for non-trusted players to take items, it is not considered theft.
+        8.5.1. This only applies to players trusted in claims - if the permissions allow for non-trusted players to take items, it is not considered theft.
 
-[Severe] Do not grief or steal from the houses of the OG players at spawn. This is strictly prohibited.
+        8.5.2. **[Severe]** Do not grief or steal from the houses of the OG players at spawn. This is strictly prohibited.
 
-[Severe] Should staff deem the amount stolen to be extraordinarily large, it will be considered grand theft and be punished more severely than regular theft.
+8.6. **[Severe]** Should staff deem the amount stolen to be extraordinarily large, it will be considered grand theft and be punished more severely than regular theft.
 
 ***
 
