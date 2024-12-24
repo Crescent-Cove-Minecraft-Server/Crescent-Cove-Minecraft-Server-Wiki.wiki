@@ -292,7 +292,8 @@ Griefing is defined as the destruction or construction of disruptive structures 
 
 7.1. **[Minor]** No building at spawn without permission.
 
-        7.1.1. **[Severe]** Do not grief or steal from the houses of the OG players at spawn. This is strictly prohibited, regardless of whether the land is claimed or not.
+        7.1.1. **[Severe]** Do not grief or steal from the houses of the OG players at spawn. This is strictly prohibited, regardless of  
+        whether the land is claimed or not.
 
 7.2. **[Minor]** TNT Cannons are not allowed.
 
@@ -302,15 +303,19 @@ Griefing is defined as the destruction or construction of disruptive structures 
 
 7.5. **[Minor]** Large-scale griefing is not allowed. However, claiming your land is encouraged and small instances of griefing need to be handled between players.
 
-        7.5.1. **[Moderate]** Large-scale griefing within a claim, or the wilderness within 3 chunks of a claim, is disallowed, unless it is done by the owner of the claim.
+        7.5.1. **[Moderate]** Large-scale griefing within a claim, or the wilderness within 3 chunks of a claim, is disallowed, unless  
+        it is done by the owner of the claim.
 
-> > > > This counts for the removal of buildings, unless there is explicit permission from the claim owner to proceed with such removal, or otherwise the player removing is also the player who built the structure.
+> > > This counts for the removal of buildings, unless there is explicit permission from the claim owner to proceed with such removal, or otherwise the player removing is also the player who built the structure.
 
         7.5.2. **[Moderate]** Extreme resource collection can be counted as griefing, based on staff discretion.
 
-        7.5.3. **[Severe]** Should staff deem the amount griefed to be extraordinarily large, it will be considered major griefing and be punished more severely than regular griefing.
+        7.5.3. **[Severe]** Should staff deem the amount griefed to be extraordinarily large, it will be considered major griefing and  
+        be punished more severely than regular griefing.
 
-        7.5.4. **[Severe]** Using lava and water to create large cobblestone structures, also known as lavacasting, is not allowed. This is generally considered more grave than other forms of griefing, and is disallowed in all circumstances both within claims and in the wilderness.
+        7.5.4. **[Severe]** Using lava and water to create large cobblestone structures, also known as lavacasting, is not allowed.  
+        This is generally considered more grave than other forms of griefing, and is disallowed in all circumstances both within  
+        claims and in the wilderness.
 
 7.6. Inappropriate builds will be removed and may result in punishment.
 
