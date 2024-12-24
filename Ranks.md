@@ -31,7 +31,7 @@ Explorer is the rank all players are assigned to when you join the world. It giv
 The Adventurer rank gives you access to all of the basic commands you'd need to enjoy the server! This includes the ability to be able to send teleport request, AngelChest commands, and more.
 
 **Cost:** 1000  
-**Experience:**  
+**Experience:** 2 XP Levels  
 **Commands/Permissions:**   
 * Can place SilkSpawners.
 * Nickname can be green and dark green.
@@ -51,8 +51,8 @@ The Adventurer rank gives you access to all of the basic commands you'd need to 
 
 The Merchant rank gains access to commands that make it easier to buy, sell, and otherwise trade items.
 
-**Cost:**  
-**Experience:**  
+**Cost:** 2500  
+**Experience:** 5 XP Levels  
 **Commands/Permissions:** 
 * +1 Homes
 * Nickname can be gold.
@@ -69,8 +69,8 @@ The Merchant rank gains access to commands that make it easier to buy, sell, and
 
 The Artisan rank provides commands that make it easier to craft and create items, as well as making it easier to further grow your trade work.
 
-**Cost:**  
-**Experience:**  
+**Cost:** 5000  
+**Experience:** 10 XP Levels  
 **Commands/Permissions:**  
 * +1 Homes
 * Nickname can be yellow.
@@ -83,8 +83,8 @@ The Artisan rank provides commands that make it easier to craft and create items
 
 The Noble rank represents becoming more affluent and building networks with other nobles. This means you can discover who anyone is and put out manhunts for unsavory individuals.
 
-**Cost:**  
-**Experience:**  
+**Cost:** 10000  
+**Experience:** 10 XP Levels
 **Commands/Permissions:**  
 * +1 Homes
 * Nickname can be aqua and bolded.
