@@ -400,7 +400,8 @@ Toxicity is considered to be a set of behaviors done with the intent or effect, 
 
         11.1.1. **[Extreme]** Hard slurs (words whose main or only usage is derogatory against a group of people) are bannable. 
 
-        11.1.2. **[Severe]** Soft slurs (words that are not necessarily derogatory, but can still be charged with offensive intent) will be punished depending on context. 
+        11.1.2. **[Severe]** Soft slurs (words that are not necessarily derogatory, but can still be charged with offensive intent) will be  
+        punished depending on context. 
 
 > > > Soft slurs with clear derogatory intent will be punished as if they were hard slurs. 
 
