@@ -497,7 +497,7 @@ Toxicity is considered to be a set of behaviors done with the intent or effect, 
         15.2.3. **[Extreme]** Committing clearly illegal acts within the community or server, especially those with social  
         ramifications, is punishable.
 
-15.3. Investigations, Evidence, Blackmail, and Weaponization
+15.3. Investigations, Evidence, Blackmail, and Weaponization:
 
         15.3.1. **[Severe]** Withholding evidence of a player's rule break that is currently punishable in order to get in-game or  
         social advantages or favors from that player is not allowed. 
