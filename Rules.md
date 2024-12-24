@@ -416,9 +416,7 @@ Toxicity is considered to be a set of behaviors done with the intent or effect, 
 
 12.2. Players are allowed to engage in honest and good faith discussion of these events, so long as it does not devolve into apologetical dismissal or glorification of their perpetrators, or otherwise validation.
 
-        12.2.1. This extends, but is not limited to, the Holocaust, the Holodomor, crimes against Native Americans, colonial  
-        atrocities, Armenian genocide, Rwandan genocide, atrocities perpetrated by Imperial Japan, Soviet purges &  
-        manmade famines, Bengali famine, enslavement & genocide of Black Americans, the Khmer Rouge, etc.
+> This extends, but is not limited to, the Holocaust, the Holodomor, crimes against Native Americans, colonial atrocities, Armenian genocide, Rwandan genocide, atrocities perpetrated by Imperial Japan, Soviet purges &   manmade famines, Bengali famine, enslavement & genocide of Black Americans, the Khmer Rouge, etc.
 
 12.3. **[Minor]** Political discussion relating to in-real-life issues is discouraged. Staff reserves the right to shut down political discussions, especially in cases where it could be considered that the discussion will devolve into toxicity or edginess. The same extends to discussions on in-real-life religions.
 
