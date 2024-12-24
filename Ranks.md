@@ -56,8 +56,8 @@ The Merchant rank gains access to commands that make it easier to buy, sell, and
 **Commands/Permissions:** 
 * +1 Homes
 * Nickname can be gold.
-* Can create QuickShops (`/quickshop create`, etc.)
-* BlepFishing Commands (`/bf leaderboard`, `/bf listfish`, `/bf quests`, `/bf sell`, etc.)
+* Can create QuickShops (`create`, etc.)
+* BlepFishing Commands (`leaderboard`, `listfish`, `quests`, `sell`, etc.)
 * `/baltop`
 * `/condense`
 * `/pay`
@@ -73,8 +73,8 @@ The Artisan rank provides commands that make it easier to craft and create items
 **Experience:**  
 **Commands/Permissions:**  
 * +1 Homes
-* Nicknames can be yellow.
-* Can create PlayerWarps (`/pwarp create`, `/pwarp setlore`, `/pwarp setprice`, etc.)
+* Nickname can be yellow.
+* Can create PlayerWarps (`create`, `setlore`, `setprice`, etc.)
 * `/recipe`
 * `/showitem player`
 * `/workbench`
@@ -87,8 +87,8 @@ The Noble rank represents becoming more affluent and building networks with othe
 **Experience:**  
 **Commands/Permissions:**  
 * +1 Homes
-* Nicknames can be aqua and bolded.
-* You can now break and pickup spawners with silk touch pickaxes (SilkSpawners).
+* Nickname can be aqua and bolded.
+* Can break and pickup spawners with silk touch pickaxes (SilkSpawners).
 * `/whois`, `/realname`
 * `/wanted`
 
@@ -100,18 +100,92 @@ The Squire rank gives you some cosmetic features, as well as the ability to trac
 **Experience:**  
 **Commands/Permissions:**  
 * +1 Homes
-* Nicknames can be dark aqua.
+* Nickname can be dark aqua.
 * `/seen`
 * `/hat`
 
 ## Knight
 
-The Knight rank
+The Knight rank gives you a few quality of life commands to show off your items!
 
 **Cost:**  
 **Experience:**  
 **Commands/Permissions:**  
 * +1 Homes
-* Nicknames can be blue.
+* Nickname can be blue.
 * `/showitem chat` (inventory, enderchest, slot)
 * `/showitem` (all, inventory, enderchest, slot)
+
+## Paladin
+
+The Paladin rank gives you the ability to heal minor wounds after training in magical arts. 
+
+**Cost:**  
+**Experience:**  
+**Commands/Permissions:**  
+* +1 Home
+* Nickname can be dark blue.
+* `/heal`
+
+## Duke
+
+The Duke rank gains the luxury of being able to have pets that can help you out in your daily activities and fighting, as well as convenience commands.
+
+**Cost:**  
+**Experience:**  
+**Commands/Permissions:**  
+* +1 Home
+* Nickname can be light purple.
+* Can use the MyPet plugin (`store`, `switch`, `skilltree`, etc.)
+* Pet storage limit of 3.
+* `/enderchest`
+
+## Monarch
+
+The Monarch rank gives you the ability to feed yourself a small amount over time and extract enchantments from various tools.
+
+**Cost:**  
+**Experience:**  
+**Commands/Permissions:**  
+* +1 Home
+* Nickname can be dark purple.
+* Pet storage limit of 6.
+* `/uextract`
+* `/feed`
+
+## Count
+
+The Count rank gives you the ability to create castles with large, automatic doors, and travel through the world more openly.
+
+**Cost:**  
+**Experience:**  
+**Commands/Permissions:**  
+* +1 Home
+* Nickname can be dark red.
+* Can use the BigDoor plugin (`createdoor`, `toggledoor`, etc.)
+* Can create 1 Waygate.
+* `/back` (Overworld only, on teleport)
+
+## Master
+
+The Master rank gains you the ability to return to where you've died and create multiple waygates that let you travel throughout the realms.
+
+**Cost:**  
+**Experience:**  
+**Commands/Permissions:**  
+* +1 Home
+* Can create 4 Waygates.
+* `/back` (Overworld only, on death)
+
+## Valkyrie
+
+The Valkyrie rank
+
+**Cost:**  
+**Experience:**  
+**Commands/Permissions:**  
+* +1 Home
+* Can create 10 Waygates.
+* `/back` (all realms)
+* `/repair`
+* `/fly` (Overworld only, not during combat)
