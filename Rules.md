@@ -342,9 +342,9 @@ Griefing is defined as the destruction or construction of disruptive structures 
         8.5.1. This only applies to players trusted in claims - if the permissions allow for non-trusted players to take items, it is  
         not considered theft.
 
-        8.5.2. **[Severe]** Do not grief or steal from the houses of the OG players at spawn. This is strictly prohibited.
+8.6. **[Severe]** Do not grief or steal from the houses of the OG players at spawn. This is strictly prohibited.
 
-8.6. **[Severe]** Should staff deem the amount stolen to be extraordinarily large, it will be considered grand theft and be punished more severely than regular theft.
+8.7. **[Severe]** Should staff deem the amount stolen to be extraordinarily large, it will be considered grand theft and be punished more severely than regular theft.
 
 ***
 
