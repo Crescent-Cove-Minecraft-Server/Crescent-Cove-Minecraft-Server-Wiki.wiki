@@ -176,12 +176,12 @@ A condensed list of all of our rules, please make sure to read through these as 
 
 3.2. Mods used for performance improvement (Optifine, Sodium, etc.), cosmetic (Shaders, Illuminations), or quality of life (Litematica, Minimap, Replay Mod) are allowed. 
 
-        3.2.1. **[Severe]** Exploiting these mods in order to XRay, access areas you are not supposed to access, or gain any other  
+        3.2.1. **[Severe]** Exploiting these mods in order to XRay, access areas you are not supposed to access, or gain any other   
         type of unfair advantage is not allowed. 
 
         3.2.2. **[Severe]** The Litematica Printer add-on and see-through lava are not allowed. 
 
-        3.2.3. **[Moderate]** Minimap features like seeing invisible people, crouched people and seeing the Y-level of players are  
+        3.2.3. **[Moderate]** Minimap features like seeing invisible people, crouched people and seeing the Y-level of players are   
         not allowed. 
 
         3.2.4. **[Moderate]** Texture packs that show armor durability of other players are not allowed.
