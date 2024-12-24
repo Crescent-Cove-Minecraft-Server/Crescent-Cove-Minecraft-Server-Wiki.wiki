@@ -262,8 +262,9 @@ A condensed list of all of our rules, please make sure to read through these as 
         item.
 
         6.5.3. **[Moderate]** Using /rename, /lore and /setloreline to create items that look like they have enchantments that they  
-        don’t actually have. Creating “fake enchantments” is still allowed, as long as the enchantment has a different base color  
-        than gray, or it doesn’t have the same name as any of the enchantments in vanilla Minecraft and you don’t claim that it is a real enchantment.
+        don’t actually have. Creating “fake enchantments” is still allowed, as long as the enchantment has a different base  
+        color than gray, or it doesn’t have the same name as any of the enchantments in vanilla Minecraft and you don’t claim  
+        that it is a real enchantment.
 
         6.5.4. **[Moderate]** Falsely claiming to own land and “selling it” to other players. This can include, but is not limited to,  
         using an account with a similar name as the owner of the land, doctoring screenshots to make it look like you own the  
