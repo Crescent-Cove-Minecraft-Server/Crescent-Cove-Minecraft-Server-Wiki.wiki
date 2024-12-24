@@ -398,11 +398,11 @@ Toxicity is considered to be a set of behaviors done with the intent or effect, 
 
 11.1. **[Severe]** The use of derogatory slurs is disallowed as per staff discretion.
 
-11.1.1. **[Extreme]** Hard slurs (words whose main or only usage is derogatory against a group of people) are bannable. 
+        11.1.1. **[Extreme]** Hard slurs (words whose main or only usage is derogatory against a group of people) are bannable. 
 
-11.1.2. **[Severe]** Soft slurs (words that are not necessarily derogatory, but can still be charged with offensive intent) will be punished depending on context. 
+        11.1.2. **[Severe]** Soft slurs (words that are not necessarily derogatory, but can still be charged with offensive intent) will be punished depending on context. 
 
-> > Soft slurs with clear derogatory intent will be punished as if they were hard slurs. 
+> > > Soft slurs with clear derogatory intent will be punished as if they were hard slurs. 
 
 11.2. **[Extreme]** No blatant/insensitive discrimination or comments based on race, gender, sexuality or religion. Moderation will be issued based on examination of its severity.
 
@@ -430,9 +430,9 @@ Toxicity is considered to be a set of behaviors done with the intent or effect, 
 
 13.1. **[Moderate]** Ban Folders - Keeping folders to store and categorize massive amounts of evidence in order to pull out when it is advantageous is not allowed. This is scummy metagaming. 
 
-> > This is only bannable with evidence of a dedicated ban folder, not player testament alone. 
+> This is only bannable with evidence of a dedicated ban folder, not player testament alone. 
 
-> > This does not apply if someone is building a case for recent toxicity against a specific player.
+> This does not apply if someone is building a case for recent toxicity against a specific player.
 
 13.2. **[Severe]** Ban Wars - It is not allowed to report someone as an in-game tool, aka starting a “ban war”. Any evidence that directly shows players intending to use bans as a weapon in a conflict, starting a ban war, use blackmail of evidence in order to influence in game events, etc., will result in this player being banned.
 
@@ -480,13 +480,13 @@ Toxicity is considered to be a set of behaviors done with the intent or effect, 
 
 ## 15. Miscellaneous Rules
 
-15.1. Sharing Personal Information
+15.1. Sharing Personal Information:
 
         15.1.1. **[Severe]** Any reported jokes in any Crescent Cove related servers that involve the distribution of random, valid IP           addresses (IPv4 format xxx.xxx.xxx.xxx), phone numbers, or addresses will be punished.
 
         15.1.2. **[Extreme]** The distribution of IP Grabbers or Viruses, as well as the act of doxxing, are strictly forbidden. 
 
-> > This includes, but is not limited to, sharing someone else’s sensitive/private information such as names, addresses, phone numbers, region of residence, etc.
+> > > This includes, but is not limited to, sharing someone else’s sensitive/private information such as names, addresses, phone numbers, region of residence, etc.
 
 15.2. Illegal Behavior:
 
@@ -503,9 +503,9 @@ Toxicity is considered to be a set of behaviors done with the intent or effect, 
         15.3.1. **[Severe]** Withholding evidence of a player's rule break that is currently punishable in order to get in-game or  
         social advantages or favors from that player is not allowed. 
 
-> > Any evidence of this must require the blackmailer using the evidence as a way to get what they want, or threatening to leak or report for it. 
+> > > Any evidence of this must require the blackmailer using the evidence as a way to get what they want, or threatening to leak or report for it. 
 
-> > This does not apply to blackmailing using in-game political or social information, this form of in-game blackmail is allowed.
+> > > This does not apply to blackmailing using in-game political or social information, this form of in-game blackmail is allowed.
 
         15.3.2. **[Extreme]** Lying during staff investigations of rule breaking, even surrounding the context of the rules, may  
         result in a ban, especially when the investigation surrounds a serious issue.
