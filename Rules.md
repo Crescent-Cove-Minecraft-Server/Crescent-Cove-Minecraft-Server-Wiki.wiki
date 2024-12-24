@@ -167,16 +167,14 @@ A condensed list of all of our rules, please make sure to read through these as 
         3.1.1. **[Extreme]** Continuing to use resources that are considered hacking will result in the player being permanently  
         banned.
 
-        3.1.2. Punishable resources/actions include but are not limited to: hacked/blacklisted clients; resource packs, such as  
-        armor overlays and x-ray textures; macros/auto-clickers; scripting; use of any form of fly boosting; world downloaders;  
-        blackmailing/threats; faking hacks or forging proof.
+> > Punishable resources/actions include but are not limited to: hacked/blacklisted clients; resource packs, such as armor overlays and x-ray textures; macros/auto-clickers; scripting; use of any form of fly boosting; world downloaders; blackmailing/threats; faking hacks or forging proof.
 
         3.1.3. Hacks and modifications such as FlyHacks, speed hacks, player/bed finders, Kill Aura, and others, will result in an  
         irrevocable, permanent ban.
 
 3.2. Mods used for performance improvement (Optifine, Sodium, etc.), cosmetic (Shaders, Illuminations), or quality of life (Litematica, Minimap, Replay Mod) are allowed. 
 
-        3.2.1. **[Severe]** Exploiting these mods in order to XRay, access areas you are not supposed to access, or gain any other  
+        3.2.1. **[Severe]** Exploiting these mods in order to x-ray, access areas you are not supposed to access, or gain any other  
         type of unfair advantage is not allowed. 
 
         3.2.2. **[Severe]** The Litematica Printer add-on and see-through lava are not allowed. 
