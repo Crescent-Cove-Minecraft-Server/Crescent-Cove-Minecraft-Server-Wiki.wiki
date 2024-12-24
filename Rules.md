@@ -376,21 +376,21 @@ Griefing is defined as the destruction or construction of disruptive structures 
 
 Toxicity is considered to be a set of behaviors done with the intent or effect, willing or not, of insulting, belittling, threatening, or otherwise creating a negative impact and experience for other people.
 
-The use of personal beliefs in order to justify bigotry, or the breaking of any of the rules in this document, is not accepted as a valid appeal.
+10.1. The use of personal beliefs in order to justify bigotry, or the breaking of any of the rules in this document, is not accepted as a valid appeal.
 
-Players are asked to cut contact with other players that are constantly insulting and entering in conflict with them. This can be done through discord blocks and the use of /ignore.
+10.2. Players are asked to cut contact with other players that are constantly insulting and entering in conflict with them. This can be done through discord blocks and the use of /ignore.
 
-[Moderate] Excessively hostile language is not allowed (this includes the use of things like KYS, saying others were/should’ve been bullied, bringing up trauma in a demeaning way).
+10.3. **[Moderate]** Excessively hostile language is not allowed (this includes the use of things like KYS, saying others were/should’ve been bullied, bringing up trauma in a demeaning way).
 
-[Moderate] Repeated insulting, gloating, or mockery is not allowed. Repeated insults (regarding for example- people’s intelligence, toughness, or whether or not people like them), especially in a noticeably vitriolic, angry, and profane way is not allowed.
+10.4. **[Moderate]** Repeated insulting, gloating, or mockery is not allowed. Repeated insults (regarding for example- people’s intelligence, toughness, or whether or not people like them), especially in a noticeably vitriolic, angry, and profane way is not allowed.
 
-[Moderate] The comparison of another individual or group of people to totalitarian, genocidal, or dictatorial regimes is strictly disallowed.
+10.5. **[Moderate]** The comparison of another individual or group of people to totalitarian, genocidal, or dictatorial regimes is strictly disallowed.
 
-[Severe] Should a player be found continuing to target and harass another, they will be punished accordingly.
+10.6. **[Severe]** Should a player be found continuing to target and harass another, they will be punished accordingly.
 
-[Severe] Repeatedly targeting a player or group of players through the means of wars, raiding, minor griefing in a 7 day period is harassment. 
+10.7. **[Severe]** Repeatedly targeting a player or group of players through the means of wars, raiding, minor griefing in a 7 day period is harassment. 
 
-This does not apply in the Nether.
+> This does not apply in the Nether.
 
 ***
 
