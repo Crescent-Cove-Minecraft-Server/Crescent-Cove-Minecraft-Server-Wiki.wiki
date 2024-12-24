@@ -341,7 +341,8 @@ Griefing is defined as the destruction or construction of disruptive structures 
 
 8.5. **[Moderate]** You are not allowed to unclaim and reclaim a whole town in order to steal it from its previous owner.
 
-        8.5.1. This only applies to players trusted in claims - if the permissions allow for non-trusted players to take items, it is not considered theft.
+        8.5.1. This only applies to players trusted in claims - if the permissions allow for non-trusted players to take items, it is  
+        not considered theft.
 
         8.5.2. **[Severe]** Do not grief or steal from the houses of the OG players at spawn. This is strictly prohibited.
 
@@ -351,23 +352,23 @@ Griefing is defined as the destruction or construction of disruptive structures 
 
 ## 9. Inappropriate Skins and Profiles
 
-[Severe] Players using a skin or name considered inappropriate will be banned until they change it and appeal their ban. These extend to both in-game moderation and Discord.
+9.1. **[Severe]** Players using a skin or name considered inappropriate will be banned until they change it and appeal their ban. These extend to both in-game moderation and Discord.
 
-[Severe] Profile pictures portraying suggestive or explicit sexual content is not allowed.
+9.2. **[Severe]** Profile pictures portraying suggestive or explicit sexual content is not allowed.
 
-[Severe] Skins/Profile pictures portraying the presence of sexual bodily fluids will be considered inappropriate, and therefore are not allowed.
+9.3. **[Severe]** Skins/Profile pictures portraying the presence of sexual bodily fluids will be considered inappropriate, and therefore are not allowed.
 
-[Severe] Usernames and discord bios with clear & graphic sexual intent are banned.
+9.4. **[Severe]** Usernames and discord bios with clear & graphic sexual intent are banned.
 
-[Extreme] Skins/Profile pictures that portray genocidal or dictatorial regimes, bigoted ideologies, or certain groups of recent history will be considered inappropriate. 
+9.5. **[Extreme]** Skins/Profile pictures that portray genocidal or dictatorial regimes, bigoted ideologies, or certain groups of recent history will be considered inappropriate. 
 
-This includes, but is not limited to, the Nazis, the American Confederacy, the KKK, Fascist Italy, Terrorist Groups, Imperial Japan, the Khmer Rouge, or the Soviet Union.
+> > This includes, but is not limited to, the Nazis, the American Confederacy, the KKK, Fascist Italy, Terrorist Groups, Imperial Japan, the Khmer Rouge, or the Soviet Union.
 
-[Extreme] Usernames and discord bios that refer to or glorify genocidal or dictatorial regimes, bigoted ideologies. 
+9.6. **[Extreme]** Usernames and discord bios that refer to or glorify genocidal or dictatorial regimes, bigoted ideologies.
 
-This includes, but is not limited to, the Nazis, the American Confederacy, the KKK, Fascist Italy, Terrorist Groups, Imperial Japan, the Khmer Rouge, or the Soviet Union.
+> > This includes, but is not limited to, the Nazis, the American Confederacy, the KKK, Fascist Italy, Terrorist Groups, Imperial Japan, the Khmer Rouge, or the Soviet Union.
 
-[Extreme] Usernames and discord bios containing words that are banned on the server (i.e. slurs) are banned.
+9.7. **[Extreme]** Usernames and discord bios containing words that are banned on the server (i.e. slurs) are banned.
 
 ***
 
