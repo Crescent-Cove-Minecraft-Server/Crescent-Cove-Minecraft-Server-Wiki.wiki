@@ -416,7 +416,9 @@ Toxicity is considered to be a set of behaviors done with the intent or effect, 
 
 12.2. Players are allowed to engage in honest and good faith discussion of these events, so long as it does not devolve into apologetical dismissal or glorification of their perpetrators, or otherwise validation.
 
-        12.2.1. This extends, but is not limited to, the Holocaust, the Holodomor, crimes against Native Americans, colonial atrocities, Armenian genocide, Rwandan genocide, atrocities perpetrated by Imperial Japan, Soviet purges & manmade famines, Bengali famine, enslavement & genocide of Black Americans, the Khmer Rouge, etc.
+        12.2.1. This extends, but is not limited to, the Holocaust, the Holodomor, crimes against Native Americans, colonial  
+        atrocities, Armenian genocide, Rwandan genocide, atrocities perpetrated by Imperial Japan, Soviet purges &  
+        manmade famines, Bengali famine, enslavement & genocide of Black Americans, the Khmer Rouge, etc.
 
 12.3. **[Minor]** Political discussion relating to in-real-life issues is discouraged. Staff reserves the right to shut down political discussions, especially in cases where it could be considered that the discussion will devolve into toxicity or edginess. The same extends to discussions on in-real-life religions.
 
@@ -480,7 +482,7 @@ Toxicity is considered to be a set of behaviors done with the intent or effect, 
 
 15.1. Sharing Personal Information
 
-        15.1.1. **[Severe]** Any reported jokes in any Crescent Cove related servers that involve the distribution of random, valid IP addresses (IPv4 format xxx.xxx.xxx.xxx), phone numbers, or addresses will be punished.
+        15.1.1. **[Severe]** Any reported jokes in any Crescent Cove related servers that involve the distribution of random, valid IP           addresses (IPv4 format xxx.xxx.xxx.xxx), phone numbers, or addresses will be punished.
 
         15.1.2. **[Extreme]** The distribution of IP Grabbers or Viruses, as well as the act of doxxing, are strictly forbidden. 
 
@@ -488,23 +490,28 @@ Toxicity is considered to be a set of behaviors done with the intent or effect, 
 
 15.2. Illegal Behavior:
 
-        15.2.1. **[Extreme]** All laws regarding Minecraft as a medium apply on the server. Using the server, Discord or any property related to Crescent Cove to exchange real life goods or illegal content is not allowed.
+        15.2.1. **[Extreme]** All laws regarding Minecraft as a medium apply on the server. Using the server, Discord or any  
+        property related to Crescent Cove to exchange real life goods or illegal content is not allowed.
 
         15.2.2. **[Extreme]** Encouraging illegal behavior or the exchange of real life goods.
 
-        15.2.3. **[Extreme]** Committing clearly illegal acts within the community or server, especially those with social ramifications, is punishable.
+        15.2.3. **[Extreme]** Committing clearly illegal acts within the community or server, especially those with social  
+        ramifications, is punishable.
 
 15.3. Investigations, Evidence, Blackmail, and Weaponization
 
-        15.3.1. **[Severe]** Withholding evidence of a player's rule break that is currently punishable in order to get in-game or social advantages or favors from that player is not allowed. 
+        15.3.1. **[Severe]** Withholding evidence of a player's rule break that is currently punishable in order to get in-game or  
+        social advantages or favors from that player is not allowed. 
 
 > > Any evidence of this must require the blackmailer using the evidence as a way to get what they want, or threatening to leak or report for it. 
 
 > > This does not apply to blackmailing using in-game political or social information, this form of in-game blackmail is allowed.
 
-        15.3.2. **[Extreme]** Lying during staff investigations of rule breaking, even surrounding the context of the rules, may result in a ban, especially when the investigation surrounds a serious issue.
+        15.3.2. **[Extreme]** Lying during staff investigations of rule breaking, even surrounding the context of the rules, may  
+        result in a ban, especially when the investigation surrounds a serious issue.
 
-        15.3.3. **[Extreme]** Modifying evidence (screenshots, logs, etc.) to get a benefit from staff or evade punishment is not allowed.
+        15.3.3. **[Extreme]** Modifying evidence (screenshots, logs, etc.) to get a benefit from staff or evade punishment is not  
+        allowed.
 
         15.3.4. **[Extreme]** Lying about information or evidence in order to get somebody banned is strictly not allowed.
 
