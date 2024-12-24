@@ -234,44 +234,45 @@ A condensed list of all of our rules, please make sure to read through these as 
 
 ## 5. Roleplay Rules
 
-[Moderate] You are not allowed to take inspiration from regimes, ideologies, and governments which have committed real-life atrocities or are founded on doing so. This includes, but is not limited to, the Nazis, the American Confederacy, Fascist Italy, Terrorist Groups, Imperial Japan, the Khmer Rouge, the Soviet Union, or other explicitly Fascist regimes.
+5.1. **[Moderate]** You are not allowed to take inspiration from regimes, ideologies, and governments which have committed real-life atrocities or are founded on doing so. This includes, but is not limited to, the Nazis, the American Confederacy, Fascist Italy, Terrorist Groups, Imperial Japan, the Khmer Rouge, the Soviet Union, or other explicitly Fascist regimes.
 
-[Moderate] You are not allowed to roleplay systematic slavery.
+5.2. **[Moderate]** You are not allowed to roleplay systematic slavery.
 
-[Moderate] You are not allowed to roleplay slavery of individuals, unless there is informed out-of-character consent from the enslaved party/parties.
+5.3. **[Moderate]** You are not allowed to roleplay slavery of individuals, unless there is informed out-of-character consent from the enslaved party/parties.
 
-[Moderate] You are not allowed to roleplay as real life regimes, governments, countries, peoples, or religions. This is to benefit the lore and immersion of the server.
+5.4. **[Moderate]** You are not allowed to roleplay as real life regimes, governments, countries, peoples, or religions. This is to benefit the lore and immersion of the server.
 
 ***
 
 ## 6. Plugin Rules
 
-[Moderate] In-real-life names or blatantly meme names may not be used as towny or nation names. Admins reserve the right to rename lands deemed as breaking these rules.
+6.1. **[Moderate]** In-real-life names or blatantly meme names may not be used as towny or nation names. Admins reserve the right to rename lands deemed as breaking these rules.
 
-[Moderate] Building or claiming land within 12 chunks of another town, especially if it impedes on their potential growth, is disallowed.
+6.2. **[Moderate]** Building or claiming land within 12 chunks of another town, especially if it impedes on their potential growth, is disallowed.
 
-If a town runs out of money, it will become ruined, and will no longer be protected by the claim after a period of time.
+6.3. If a town runs out of money, it will become ruined, and will no longer be protected by the claim after a period of time.
 
-If an owner of a town is banned, members of the town can request to have the ownership passed onto the next highest member by a staff member.
+6.4. If an owner of a town is banned, members of the town can request to have the ownership passed onto the next highest member by a staff member.
 
-[Moderate] Using any plugin on the server to scam other players is not allowed. This includes, but is not limited to:
+6.5. **[Moderate]** Using any plugin on the server to scam other players is not allowed. This includes, but is not limited to:
 
-[Moderate] Using the QuickShop plugin to create shop chests that sell another item than what you say they sell.
+        6.5.1. **[Moderate]** Using the QuickShop plugin to create shop chests that sell another item than what you say they sell.
 
-[Moderate] Using the trading plugin to trade items that have been renamed to look like another, more valuable, item.
+        6.5.2. **[Moderate]** Using the trading plugin to trade items that have been renamed to look like another, more valuable, item.
 
-[Moderate] Using /rename, /lore and /setloreline to create items that look like they have enchantments that they don’t actually have. Creating “fake enchantments” is still allowed, as long as the enchantment has a different base color than gray, or it doesn’t have the same name as any of the enchantments in vanilla Minecraft and you don’t claim that it is a real enchantment.
+        6.5.3. **[Moderate]** Using /rename, /lore and /setloreline to create items that look like they have enchantments that they don’t actually have. Creating “fake enchantments” is still allowed, as long as the enchantment has a different base color than gray, or it doesn’t have the same name as any of the enchantments in vanilla Minecraft and you don’t claim that it is a real enchantment.
 
-[Moderate] Falsely claiming to own land and “selling it” to other players. This can include, but is not limited to, using an account with a similar name as the owner of the land, doctoring screenshots to make it look like you own the land, etc.
-We suggest requesting an admin to be a middleman to prevent this.
+        6.5.4. **[Moderate]** Falsely claiming to own land and “selling it” to other players. This can include, but is not limited to, using an account with a similar name as the owner of the land, doctoring screenshots to make it look like you own the land, etc.
 
-[Severe] Scamming new or returning players.
+> > We suggest requesting an admin to be a middleman to prevent this.
 
-Naming of an item/land:
+        6.5.5. **[Severe]** Scamming new or returning players.
 
-Renaming an item (via plugin or anvil) so that it breaks any of the rules will result in a punishment equivalent to having spoken/typed it.
+6.6. Naming of an item/land:
 
-Creating/renaming a town so that it includes words that break the server rules will result in the corresponding punishment as stated above.
+        6.6.1. Renaming an item (via plugin or anvil) so that it breaks any of the rules will result in a punishment equivalent to having spoken/typed it.
+
+        6.6.2. Creating/renaming a town so that it includes words that break the server rules will result in the corresponding punishment as stated above.
 
 ***
 
