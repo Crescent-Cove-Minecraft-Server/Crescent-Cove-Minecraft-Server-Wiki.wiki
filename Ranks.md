@@ -30,7 +30,7 @@ Explorer is the rank all players are assigned to when you join the world. It giv
 
 The Adventurer rank gives you access to all of the basic commands you'd need to enjoy the server! This includes the ability to be able to send teleport request, AngelChest commands, and more.
 
-**Cost:** 1000  
+**Cost:** 1,000  
 **Experience:** 2 XP Levels  
 **Commands/Permissions:**   
 * Can place SilkSpawners.
@@ -51,7 +51,7 @@ The Adventurer rank gives you access to all of the basic commands you'd need to 
 
 The Merchant rank gains access to commands that make it easier to buy, sell, and otherwise trade items.
 
-**Cost:** 2500  
+**Cost:** 2,500  
 **Experience:** 5 XP Levels  
 **Commands/Permissions:** 
 * +1 Homes
@@ -69,7 +69,7 @@ The Merchant rank gains access to commands that make it easier to buy, sell, and
 
 The Artisan rank provides commands that make it easier to craft and create items, as well as making it easier to further grow your trade work.
 
-**Cost:** 5000  
+**Cost:** 5,000  
 **Experience:** 10 XP Levels  
 **Commands/Permissions:**  
 * +1 Homes
@@ -83,8 +83,8 @@ The Artisan rank provides commands that make it easier to craft and create items
 
 The Noble rank represents becoming more affluent and building networks with other nobles. This means you can discover who anyone is and put out manhunts for unsavory individuals.
 
-**Cost:** 10000  
-**Experience:** 10 XP Levels
+**Cost:** 10,000  
+**Experience:** 10 XP Levels  
 **Commands/Permissions:**  
 * +1 Homes
 * Nickname can be aqua and bolded.
@@ -96,8 +96,8 @@ The Noble rank represents becoming more affluent and building networks with othe
 
 The Squire rank gives you some cosmetic features, as well as the ability to track down individuals who may have not been seen around for a while.
 
-**Cost:**  
-**Experience:**  
+**Cost:** 15,000  
+**Experience:** 10 XP Levels. 
 **Commands/Permissions:**  
 * +1 Homes
 * Nickname can be dark aqua.
@@ -108,8 +108,8 @@ The Squire rank gives you some cosmetic features, as well as the ability to trac
 
 The Knight rank gives you a few quality of life commands to show off your items!
 
-**Cost:**  
-**Experience:**  
+**Cost:** 25,000  
+**Experience:** 10 XP Levels  
 **Commands/Permissions:**  
 * +1 Homes
 * Nickname can be blue.
@@ -120,8 +120,8 @@ The Knight rank gives you a few quality of life commands to show off your items!
 
 The Paladin rank gives you the ability to heal minor wounds after training in magical arts. 
 
-**Cost:**  
-**Experience:**  
+**Cost:** 50,000  
+**Experience:** 10 XP Level  
 **Commands/Permissions:**  
 * +1 Home
 * Nickname can be dark blue.
@@ -131,7 +131,7 @@ The Paladin rank gives you the ability to heal minor wounds after training in ma
 
 The Duke rank gains the luxury of being able to have pets that can help you out in your daily activities and fighting, as well as convenience commands.
 
-**Cost:**  
+**Cost:** 100,000
 **Experience:**  
 **Commands/Permissions:**  
 * +1 Home
@@ -144,8 +144,8 @@ The Duke rank gains the luxury of being able to have pets that can help you out 
 
 The Monarch rank gives you the ability to feed yourself a small amount over time and extract enchantments from various tools.
 
-**Cost:**  
-**Experience:**  
+**Cost:** 500,000  
+**Experience:** 10 XP Levels  
 **Commands/Permissions:**  
 * +1 Home
 * Nickname can be dark purple.
@@ -157,8 +157,8 @@ The Monarch rank gives you the ability to feed yourself a small amount over time
 
 The Count rank gives you the ability to create castles with large, automatic doors, and travel through the world more openly.
 
-**Cost:**  
-**Experience:**  
+**Cost:** 1,000,000  
+**Experience:** 10 XP Levels  
 **Commands/Permissions:**  
 * +1 Home
 * Nickname can be dark red.
@@ -170,8 +170,8 @@ The Count rank gives you the ability to create castles with large, automatic doo
 
 The Master rank gains you the ability to return to where you've died and create multiple waygates that let you travel throughout the realms.
 
-**Cost:**  
-**Experience:**  
+**Cost:** 2,500,000  
+**Experience:** 10 XP Levels  
 **Commands/Permissions:**  
 * +1 Home
 * Can create 4 Waygates.
@@ -181,8 +181,8 @@ The Master rank gains you the ability to return to where you've died and create 
 
 The Valkyrie rank
 
-**Cost:**  
-**Experience:**  
+**Cost:** 5,000,000  
+**Experience:** 10 XP Levels    
 **Commands/Permissions:**  
 * +1 Home
 * Can create 10 Waygates.
