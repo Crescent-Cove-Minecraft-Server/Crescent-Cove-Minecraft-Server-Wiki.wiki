@@ -238,7 +238,7 @@ A condensed list of all of our rules, please make sure to read through these as 
 
 [Moderate] You are not allowed to roleplay systematic slavery.
 
-[Moderate] You are not allowed to roleplay slavery of individuals, unless there is informed out-of-character consent from the enslaved party / parties.
+[Moderate] You are not allowed to roleplay slavery of individuals, unless there is informed out-of-character consent from the enslaved party/parties.
 
 [Moderate] You are not allowed to roleplay as real life regimes, governments, countries, peoples, or religions. This is to benefit the lore and immersion of the server.
 
@@ -267,11 +267,11 @@ We suggest requesting an admin to be a middleman to prevent this.
 
 [Severe] Scamming new or returning players.
 
-Naming of an item / land:
+Naming of an item/land:
 
-Renaming an item (via plugin or anvil) so that it breaks any of the rules will result in a punishment equivalent to having spoken / typed it.
+Renaming an item (via plugin or anvil) so that it breaks any of the rules will result in a punishment equivalent to having spoken/typed it.
 
-Creating / renaming a town so that it includes words that break the server rules will result in the corresponding punishment as stated above.
+Creating/renaming a town so that it includes words that break the server rules will result in the corresponding punishment as stated above.
 
 ***
 
@@ -287,7 +287,7 @@ NOTE: Griefing rules do not apply to the Nether, which is considered Bad Lands.
 
 [Minor] TNT Cannons are not allowed.
 
-[Minor] Redstone flying machines are allowed only in the End and must be personal sized, and must be deactivated / destroyed after use.
+[Minor] Redstone flying machines are allowed only in the End and must be personal sized, and must be deactivated/destroyed after use.
 
 [Moderate] Unending redstone cycles are disallowed.
 
@@ -389,7 +389,7 @@ This does not apply in the Nether.
 
 Soft slurs with clear derogatory intent will be punished as if they were hard slurs. 
 
-[Extreme] No blatant / insensitive discrimination or comments based on race, gender, sexuality or religion. Moderation will be issued based on examination of its severity.
+[Extreme] No blatant/insensitive discrimination or comments based on race, gender, sexuality or religion. Moderation will be issued based on examination of its severity.
 
 ***
 
