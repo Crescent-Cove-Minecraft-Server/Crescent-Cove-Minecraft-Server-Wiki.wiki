@@ -94,4 +94,24 @@ The Noble rank represents becoming more affluent and building networks with othe
 
 ## Squire
 
-The Squire rank
+The Squire rank gives you some cosmetic features, as well as the ability to track down individuals who may have not been seen around for a while.
+
+**Cost:**  
+**Experience:**  
+**Commands/Permissions:**  
+* +1 Homes
+* Nicknames can be dark aqua.
+* `/seen`
+* `/hat`
+
+## Knight
+
+The Knight rank
+
+**Cost:**  
+**Experience:**  
+**Commands/Permissions:**  
+* +1 Homes
+* Nicknames can be blue.
+* `/showitem chat` (inventory, enderchest, slot)
+* `/showitem` (all, inventory, enderchest, slot)
