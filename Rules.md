@@ -396,15 +396,15 @@ Toxicity is considered to be a set of behaviors done with the intent or effect, 
 
 ## 11. Bigotry Rules 
 
-[Severe] The use of derogatory slurs is disallowed as per staff discretion.
+11.1. **[Severe]** The use of derogatory slurs is disallowed as per staff discretion.
 
-[Extreme] Hard slurs (words whose main or only usage is derogatory against a group of people) are bannable. 
+11.1.1. **[Extreme]** Hard slurs (words whose main or only usage is derogatory against a group of people) are bannable. 
 
-[Severe] Soft slurs (words that are not necessarily derogatory, but can still be charged with offensive intent) will be punished depending on context. 
+11.1.2. **[Severe]** Soft slurs (words that are not necessarily derogatory, but can still be charged with offensive intent) will be punished depending on context. 
 
-Soft slurs with clear derogatory intent will be punished as if they were hard slurs. 
+> > Soft slurs with clear derogatory intent will be punished as if they were hard slurs. 
 
-[Extreme] No blatant/insensitive discrimination or comments based on race, gender, sexuality or religion. Moderation will be issued based on examination of its severity.
+11.2. **[Extreme]** No blatant/insensitive discrimination or comments based on race, gender, sexuality or religion. Moderation will be issued based on examination of its severity.
 
 ***
 
@@ -412,99 +412,100 @@ Soft slurs with clear derogatory intent will be punished as if they were hard sl
 
 “Edgy” is understood as anything that glorifies or makes humour out of the holocaust, slavery, manmade famines, September 11th, political torture, pedophilia, the AIDS epidemic, domestic abuse, antisemitic conspiracy theories, descriptive gore, mental health issues, and other sensitive topics. It also extends to anything that mocks ethnicities, minorities, gender identity, etc.
 
-Staff reserves the right to shut down any discussions involving edgy topics.
+12.1. Staff reserves the right to shut down any discussions involving edgy topics.
 
-Players are allowed to engage in honest and good faith discussion of these events, so long as it does not devolve into apologetical dismissal or glorification of their perpetrators, or otherwise validation.
+12.2. Players are allowed to engage in honest and good faith discussion of these events, so long as it does not devolve into apologetical dismissal or glorification of their perpetrators, or otherwise validation.
 
-This extends, but is not limited to, the Holocaust, the Holodomor, crimes against Native Americans, colonial atrocities, Armenian genocide, Rwandan genocide, atrocities perpetrated by Imperial Japan, Soviet purges & manmade famines, Bengali famine, enslavement & genocide of Black Americans, the Khmer Rouge, etc.
+        12.2.1. This extends, but is not limited to, the Holocaust, the Holodomor, crimes against Native Americans, colonial atrocities, Armenian genocide, Rwandan genocide, atrocities perpetrated by Imperial Japan, Soviet purges & manmade famines, Bengali famine, enslavement & genocide of Black Americans, the Khmer Rouge, etc.
 
-[Minor] Political discussion relating to in-real-life issues is discouraged. Staff reserves the right to shut down political discussions, especially in cases where it could be considered that the discussion will devolve into toxicity or edginess. The same extends to discussions on in-real-life religions.
+12.3. **[Minor]** Political discussion relating to in-real-life issues is discouraged. Staff reserves the right to shut down political discussions, especially in cases where it could be considered that the discussion will devolve into toxicity or edginess. The same extends to discussions on in-real-life religions.
 
-[Moderate] Needlessly edgy statements, jokes, memes and language are not allowed.
+12.4. **[Moderate]** Needlessly and excessively edgy statements, jokes, memes and language are not allowed.
 
 ***
 
 ## 13. Targeted Bans & Ban Weaponization
 
-[Moderate] Ban Folders - Keeping folders to store and categorize massive amounts of evidence in order to pull out when it is advantageous is not allowed. This is scummy metagaming. 
+13.1. **[Moderate]** Ban Folders - Keeping folders to store and categorize massive amounts of evidence in order to pull out when it is advantageous is not allowed. This is scummy metagaming. 
 
-This is only bannable with evidence of a dedicated ban folder, not player testament alone. 
+> > This is only bannable with evidence of a dedicated ban folder, not player testament alone. 
 
-This does not apply if someone is building a case for recent toxicity against a specific player.
+> > This does not apply if someone is building a case for recent toxicity against a specific player.
 
-[Severe] Ban Wars - It is not allowed to report someone as an in-game tool, aka starting a “ban war”. Any evidence that directly shows players intending to use bans as a weapon in a conflict, starting a ban war, use blackmail of evidence in order to influence in game events, etc., will result in this player being banned.
+13.2. **[Severe]** Ban Wars - It is not allowed to report someone as an in-game tool, aka starting a “ban war”. Any evidence that directly shows players intending to use bans as a weapon in a conflict, starting a ban war, use blackmail of evidence in order to influence in game events, etc., will result in this player being banned.
 
-This may lead to a reduction in the original reported ban based on staff discretion. 
+> This may lead to a reduction in the original reported ban based on staff discretion. 
 
-This does not apply based on the timing or speculated motivation of a report alone, and must be based on clear and direct evidence.
+> This does not apply based on the timing or speculated motivation of a report alone, and must be based on clear and direct evidence.
 
 ***
 
 ## 14. Sexual Interaction Rules
 
-Interactions or comments of sexual and erotic nature are not allowed. 
+14.1. Interactions or comments of sexual and erotic nature are not allowed. 
 
-This extends to all Crescent Cove platforms. 
+> This extends to all Crescent Cove platforms. 
 
-It’s important to note that sexual interaction rules regarding minors (pedophilia) do not abide by the statute of limitations! This is all for the safety of our community.
+> It’s important to note that sexual interaction rules regarding minors (pedophilia) do not abide by the statute of limitations! This is all for the safety of our community.
 
-Staff reserves the right to confiscate in-game books containing sexual material.
+14.2. Staff reserves the right to confiscate in-game books containing sexual material.
 
-If you are a minor (under 18 or the age of consent in your country) and another player asks to meet you in person, please contact staff immediately.
+14.3. If you are a minor (under 18 or the age of consent in your country) and another player asks to meet you in person, please contact staff immediately.
 
-[Moderate] Reaching out or seeking sexual interaction as a minor is punishable. Lying about your age in these circumstances is also punishable.
+14.4. **[Moderate]** Reaching out or seeking sexual interaction as a minor is punishable. Lying about your age in these circumstances is also punishable.
 
-[Moderate] Inappropriate comments towards someone, especially if they show discomfort, will be punished.
+14.5. **[Moderate]** Inappropriate comments towards someone, especially if they show discomfort, will be punished.
 
-[Extreme] Breaking the above will be punished harsher should the victim be a minor.
+        14.5.1. **[Extreme]** Breaking the above will be punished harsher should the victim be a minor.
 
-[Severe] DMing another player unsolicited messages of sexual or suggestive content will be punished.
+14.6. **[Severe]** DMing another player unsolicited messages of sexual or suggestive content will be punished.
 
-[Severe] Sexual, erotic, and graphic comments on public chats where minors are present will be punished.
+14.7. **[Severe]** Sexual, erotic, and graphic comments on public chats where minors are present will be punished.
 
-[Severe] Sexual activity between inappropriately aged players will result in a ban.
+14.8. **[Severe]** Sexual activity between inappropriately aged players will result in a ban.
 
-[Severe] Inciting or fabricating sexual harassment allegations will be punished.
+14.9. **[Severe]** Inciting or fabricating sexual harassment allegations will be punished.
 
-[Severe] Any evidence of low level sexual harassment or solicitation will be taken much more seriously (with a lower threshold of evidence and no plausible deniability) if the violating player has a history of these activities in our community. 
+14.10. **[Severe]** Any evidence of low level sexual harassment or solicitation will be taken much more seriously (with a lower threshold of evidence and no plausible deniability) if the violating player has a history of these activities in our community. 
 
-[Severe] Erotic roleplay is not allowed anywhere within the Crescent Cove community.
+14.11. **[Severe]** Erotic roleplay is not allowed anywhere within the Crescent Cove community.
 
-[Severe] Writing and/or distributing sexual content is punishable.
+14.12. **[Severe]** Writing and/or distributing sexual content is punishable.
 
-[Extreme]  Pedophilia, grooming or sexual harassment of any kind will fall under illicit behaviour will result in a ban.
+14.13. **[Extreme]**  Pedophilia, grooming or sexual harassment of any kind will fall under illicit behavior will result in a ban.
 
 ***
 
 ## 15. Miscellaneous Rules
 
-Sharing Personal Information
+15.1. Sharing Personal Information
 
-[Severe] Any reported jokes in any Crescent Cove related servers that involve the distribution of random, valid IP addresses (IPv4 format xxx.xxx.xxx.xxx), phone numbers, or addresses will be punished.
+        15.1.1. **[Severe]** Any reported jokes in any Crescent Cove related servers that involve the distribution of random, valid IP addresses (IPv4 format xxx.xxx.xxx.xxx), phone numbers, or addresses will be punished.
 
-[Extreme] The distribution of IP Grabbers or Viruses, as well as the act of doxxing, are strictly forbidden. 
+        15.1.2. **[Extreme]** The distribution of IP Grabbers or Viruses, as well as the act of doxxing, are strictly forbidden. 
 
-This includes, but is not limited to, sharing someone else’s sensitive/private information such as names, addresses, phone numbers, region of residence, etc.
+> > This includes, but is not limited to, sharing someone else’s sensitive/private information such as names, addresses, phone numbers, region of residence, etc.
 
-Illegal Behavior:
+15.2. Illegal Behavior:
 
-[Extreme] All laws regarding Minecraft as a medium apply on the server. Using the server, Discord or any property related to Crescent Cove to exchange real life goods or illegal content is not allowed.
+        15.2.1. **[Extreme]** All laws regarding Minecraft as a medium apply on the server. Using the server, Discord or any property related to Crescent Cove to exchange real life goods or illegal content is not allowed.
 
-[Extreme] Encouraging illegal behavior or the exchange of real life goods.
+        15.2.2. **[Extreme]** Encouraging illegal behavior or the exchange of real life goods.
 
-[Extreme] Committing clearly illegal acts within the community or server, especially those with social ramifications, is punishable.
-Investigations, Evidence, Blackmail, and Weaponization
+        15.2.3. **[Extreme]** Committing clearly illegal acts within the community or server, especially those with social ramifications, is punishable.
 
-[Severe] Withholding evidence of a player's rule break that is currently punishable in order to get in-game or social advantages or favors from that player is not allowed. 
+15.3. Investigations, Evidence, Blackmail, and Weaponization
 
-Any evidence of this must require the blackmailer using the evidence as a way to get what they want, or threatening to leak or report for it. 
+        15.3.1. **[Severe]** Withholding evidence of a player's rule break that is currently punishable in order to get in-game or social advantages or favors from that player is not allowed. 
 
-This does not apply to blackmailing using in-game political or social information, this form of in-game blackmail is allowed.
+> > Any evidence of this must require the blackmailer using the evidence as a way to get what they want, or threatening to leak or report for it. 
 
-[Extreme] Lying during staff investigations of rule breaking, even surrounding the context of the rules, may result in a ban, especially when the investigation surrounds a serious issue.
+> > This does not apply to blackmailing using in-game political or social information, this form of in-game blackmail is allowed.
 
-[Extreme] Modifying evidence (screenshots, logs, etc.) to get a benefit from staff or evade punishment is not allowed.
+        15.3.2. **[Extreme]** Lying during staff investigations of rule breaking, even surrounding the context of the rules, may result in a ban, especially when the investigation surrounds a serious issue.
 
-[Extreme] Lying about information or evidence in order to get somebody banned is strictly not allowed.
+        15.3.3. **[Extreme]** Modifying evidence (screenshots, logs, etc.) to get a benefit from staff or evade punishment is not allowed.
+
+        15.3.4. **[Extreme]** Lying about information or evidence in order to get somebody banned is strictly not allowed.
 
 ***
