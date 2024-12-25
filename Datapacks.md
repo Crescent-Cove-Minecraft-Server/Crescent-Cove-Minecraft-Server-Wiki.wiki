@@ -13,4 +13,4 @@ Crescent Cove has a handful of datapacks to customize and enhance the experience
     * Universal Dyeing
     * Unlock All Recipes
     * Unpackable Ice, Netherwart, Wool
-* Villager Lead [Source](https://modrinth.com/datapack/fleeing-villager)
+* Villager Lead - [Source](https://modrinth.com/datapack/fleeing-villager)
