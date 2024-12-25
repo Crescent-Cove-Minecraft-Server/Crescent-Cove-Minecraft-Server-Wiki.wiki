@@ -1,5 +1,7 @@
 Crescent Cove has an in-game rank system that requires in-game money and experience levels to rank up! These ranks give you access to commands and permissions that vary from basic necessities, common conveniences, fun additions, to powerful skills. Currently, there are no paid ranks on Crescent Cove, but we're not opposed to adding some in the future for cosmetic and lore features!
 
+We do plan on eventually adding more benefits to the later ranks, but this is it for now. Feel free to give any suggestions!
+
 ## Explorer (Default)
 
 Explorer is the rank all players are assigned to when you join the world. It gives you limited access to basic commands, but not much else.
