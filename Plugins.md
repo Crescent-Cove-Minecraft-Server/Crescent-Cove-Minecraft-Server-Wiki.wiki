@@ -57,3 +57,31 @@ Here is a list of all of our current plugins!
 * WorldEdit
 * WorldGuard
 * Wuufu's Waygates
+
+# Brewery
+
+Brewery is a great plugin that allows you to brew your own alcohol. Some brews have special effects, but their benefit is mostly just fun! The wiki can be found (https://github.com/DieReicheErethons/Brewery/wiki)[here]!
+
+## Recipes
+
+| Recipe  | Ingredients  | Cooking Time  | Distilled  | Aging (Wood) |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Beer  | 6 Wheat  | <10 Minutes  | None  | 3 Years (Any)  |
+| Wheatbeer  | 3 Wheat  | Same as Beer  | None  | 2 Years (Birch)  |
+| Darkbeer  | 6 Wheat  | Same as Beer  | None  | 3x Beer (Dark Oak)  |
+| Red Wine  | 5 Sweet Berries  | <6 Minutes  | None  | Very Long (Any) |
+| Mead  | 6 Sugar Cane  | <5 Minutes  | None  | 4 Years (Oak)  |
+| Apple Mead  | 6 Sugar Cane, ? Apple  | Similar to Mead  | None  |  Same as Mead  |
+| Apple Cider  | Lots of Apple  | 7 - 8 Minutes  | None  | 3 Years (Any)  |
+| Apple Liquor  | Lots of Apple  | Long  | Yes  | Long (Oak)  |
+| Whiskey  | Wheat  | 1 Minute per Wheat  | Yes  | Very Long (Dark Oak)  |
+| Rum  | Lots of Sugar Cane  | Short  | Yes  | Long (Oak)  |
+| Vodka  | 1/6 Stack of Potatoes | Long  | Yes  | None  |
+| Mushroom Vodka  | Potatoes, Mushrooms  | Very Long  | Yes  | None  |
+| Gin  | 9 Wheat, Blue Flowers, Apple  | Short  | Yes  | None  |
+| Tequila  | Some Cactus  | Long  | Yes  | Long (Birch)  |
+| Absinth  | Lots of Grass  | Short  | Yes  | None  |
+| Green Absinth  | Lots of Grass, Something Greenish  | Normal  | Yes  | None  |
+| Potato Soup  | 5 Potatoes, Some Grass  | Short  | None  | None  |
+| Coffee  | Lots of Cocoa Beans, 2 Milk  | Short  | None  | None  |
+| Eggnog  | 5 Eggs, A Lil' Sugar, 1 Milk  | Short  | None  | Short (Any)  |
