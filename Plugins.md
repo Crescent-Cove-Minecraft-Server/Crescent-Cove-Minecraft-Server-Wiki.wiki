@@ -62,7 +62,9 @@ Here is a list of all of our current plugins!
 
 Brewery is a great plugin that allows you to brew your own alcohol. Some brews have special effects, but their benefit is mostly just fun! The wiki can be found (https://github.com/DieReicheErethons/Brewery/wiki)[here]!
 
-## Recipes
+## Default Recipes
+
+There's not always a lot of info on how to make some of these special drinks, so you may need to experiment in order to find what works best! Feel free to share your discoveries with others... or keep them to yourself for your own gain.
 
 | Recipe  | Ingredients  | Cooking Time  | Distilled  | Aging (Wood) |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
