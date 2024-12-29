@@ -103,3 +103,5 @@ These are the recipes we've added to the server ourselves, so these won't work a
 | Bone Tequila  | Lots of Bones, 6 Sugar, A Couple Cactus  | Very Short  | Yes  | A Few Years (Any)  |
 | Beetroot Whiskey  | Beetroot Seeds and Seeds (1:1 Ratio), 3 Sugar (20%~ of Recipe)  | Normal  | Yes, Many  | Very Long (Oak)  |
 | Brady's Brandy  | 3 Apples, A Couple Roses, A Lil' Sugar  | Short  | Yes  | Long (Spruce)  | 
+| Golden Vodka  | Potatoes (Similar to Vodka), 2 Golden Nuggets  | Long  | Yes  | None  |
+| Fire Whiskey  | Lots of Wheat, A Couple Blaze Powder  | Very Long  | Yes  | Very Long (Spruce)  |
