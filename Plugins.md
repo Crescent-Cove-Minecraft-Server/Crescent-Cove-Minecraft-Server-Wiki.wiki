@@ -87,3 +87,19 @@ There's not always a lot of info on how to make some of these special drinks, so
 | Potato Soup  | 5 Potatoes, Some Grass  | Short  | None  | None  |
 | Coffee  | Lots of Cocoa Beans, 2 Milk  | Short  | None  | None  |
 | Eggnog  | 5 Eggs, A Lil' Sugar, 1 Milk  | Short  | None  | Short (Any)  |
+
+## Custom Server Recipes
+
+These are the recipes we've added to the server ourselves, so these won't work anywhere else. Similar to the previous recipes, you may need to experiment to get these *just* right!
+
+| Recipe  | Ingredients  | Cooking Time  | Distilled  | Aging (Wood) |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Hot Chocolate  | 3 Cookies, 6 Cocoa Beans  | Short  | None  | None  |
+| Iced Coffee  | Lots of Cocoa Beans, Handful of Snowballs, Milk  | Very Short  | None  | None  |
+| Espresso  | LOTS of Cocoa Beans  | Short  | Yes  | None  |
+| Latte  | Espresso and Milk (1:2 Ratio) | Short  | Yes  | None  |
+| Beggar's Stew  | Lots of Rotten Flesh, 4 Wheat | Short  | None  |
+| Bloodwine  | A Couple Poisoned Apples, 4 Netherwart, Some Poppys  | Similar to Wine  | Yes, Many  | Long (Dark Oak  |
+| Bone Tequila  | Lots of Bones, 6 Sugar, A Couple Cactus  | Very Short  | Yes  | A Few Years (Any)  |
+| Beetroot Whiskey  | Beetroot Seeds and Seeds (1:1 Ratio), 3 Sugar (20%~ of Recipe)  | Normal  | Yes, Many  | Very Long (Oak)  |
+| Brady's Brandy  | 3 Apples, A Couple Roses, A Lil' Sugar  | Short  | Yes  | Long (Spruce)  | 
